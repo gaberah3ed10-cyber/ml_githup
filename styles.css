@@ -1,0 +1,72 @@
+/* External CSS */
+body {
+    font-family: Montserrat ;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar Styling */
+nav {
+    background-color: #003366;
+    padding: 15px;
+    text-align: center;
+
+}
+
+nav a {
+    color: white;
+    margin: 0 40px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ID Selector */
+#main-header {
+    text-align: center;
+    color: #003366;
+    margin-top: 15px;
+}
+
+/* Class Selector */
+.container {
+    width: 80%;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+}
+
+.btn {
+    background-color: #003366;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #002244;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 2px solid #333;
+}
+
+th, td {
+    padding: 20px;
+    text-align: center;
+}
